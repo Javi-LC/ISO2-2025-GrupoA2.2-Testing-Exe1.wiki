@@ -1,4 +1,4 @@
-# Wiki Page: Step 3 - Test Implementation & Coverage Analysis
+# Step 3 - Test Implementation & Coverage Analysis
 
 ## 1. Executive Summary
 **Responsible Team:** Marcos & Sardor

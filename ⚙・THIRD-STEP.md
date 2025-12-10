@@ -1,6 +1,4 @@
-# Step 3 - Test Implementation & Coverage Analysis
-
-## 1. Executive Summary
+## 1. Summary
 **Responsible Team:** Marcos & Sardor
 **Objective:** Implement the test cases designed in Step 2 using JUnit 5 and verify the quality of the implementation through code coverage analysis using JaCoCo.
 **Target Coverage:** > 80% (Achieved: **90%**).

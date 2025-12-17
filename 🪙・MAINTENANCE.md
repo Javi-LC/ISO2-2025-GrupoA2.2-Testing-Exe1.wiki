@@ -1,8 +1,8 @@
 # MAINTENANCE — Release v0.0.1
 
 **Status**
-- Release: v0.0.1 (tag pushed and release published) — (adjust if you publish later)
-- Maintenance branch: merged into main (merge commit: _insert-hash-if-applicable_)
+- Release: v0.0.1 
+- Maintenance branch: merged into main
 
 ## Short Summary
 This maintenance work normalizes package names and test locations, fixes compilation and test issues caused by duplicated or mis-cased files, adds small documentation and helper scripts, and generates quality reports (`mvn site`). Some remaining style and tooling items are listed below.
@@ -13,11 +13,6 @@ This maintenance work normalizes package names and test locations, fixes compila
 - Removed duplicate legacy files that caused compilation/package mismatches.
 - Added reporting artifacts and (optional) comparison archives under `site-comparison/`.
 - Added `scripts/gh-issues-exe1.ps1` to create/close maintenance issues.
-
-## Commits of interest
-- Maintenance commit: _insert-commit-hash_
-- Merge to main: _insert-merge-hash_
-- Version bump: _insert-version-bump-hash_
 
 ## Diagnostics (current)
 - Checkstyle: (run `mvn clean site` to get current numbers) — check `target/site/checkstyle.html`.
